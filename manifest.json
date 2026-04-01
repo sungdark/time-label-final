@@ -1,0 +1,32 @@
+{
+  "name": "@ubiquity-os/time-label",
+  "short_name": "ubiquity-os/time-label@development",
+  "description": "UbiquityOS plugin that automatically sets Time labels on GitHub issues using AI estimation.",
+  "ubiquity:listeners": [
+    "issue_comment.created",
+    "pull_request_review_comment.created",
+    "issues.opened",
+    "issues.edited"
+  ],
+  "skipBotEvents": true,
+  "configuration": {
+    "default": {},
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "default": true,
+        "type": "boolean"
+      },
+      "timeOffset": {
+        "default": 15,
+        "type": "number"
+      },
+      "timeLabels": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
